@@ -1,0 +1,5 @@
+scan_lambda_blind/
+*.root
+*.json
+*.log
+*.txt
